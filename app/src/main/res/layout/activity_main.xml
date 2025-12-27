@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#f8f9fa">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Memoria Externa - 4 Actividades"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1a73e8"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- ==================== ACTIVIDAD 1 ===-->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Actividad 1 - Mi primer archivo externo"
+                    android:textStyle="bold"
+                    android:textSize="16sp"/>
+
+                <EditText
+                    android:id="@+id/etNombreArchivo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nombre del archivo (ej: externo.txt)"
+                    android:text="externo.txt"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etContenido"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:gravity="top|start"
+                    android:hint="Escribe aquí el contenido del archivo"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="12dp"
+                    android:inputType="textMultiLine"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="12dp">
+
+                    <Button
+                        android:id="@+id/btnGuardar"
+                        style="@style/Widget.Material3.Button"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Guardar"/>
+
+                    <Button
+                        android:id="@+id/btnLeer"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Leer"
+                        android:layout_marginStart="8dp"/>
+
+                    <Button
+                        android:id="@+id/btnBorrar"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Borrar"
+                        android:layout_marginStart="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ==================== ACTIVIDAD 2 ==================== -->
+        <Button
+            android:id="@+id/btnCrearVarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actividad 2 → Crear notas.txt, datos.txt, config.json"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- ==================== ACTIVIDAD 3 ==================== -->
+        <Button
+            android:id="@+id/btnCrearCarpeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actividad 3 → Crear carpeta MisReportes/ + reporte.txt"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ==================== ACTIVIDAD 4 ==================== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Actividad 4 - Mini explorador de archivos"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerArchivos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingBottom="80dp"/>
+
+        <!-- Ruta base -->
+        <TextView
+            android:id="@+id/tvRuta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculando ruta..."
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:layout_marginTop="20dp"
+            android:background="#efefef"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MiAppArchivos - 4 Actividades</string>
+
+    <string name="hint_escribe_algo">Escribe el contenido del archivo aquí</string>
+    <string name="hint_nombre_archivo">Nombre del archivo (ej: miarchivo.txt)</string>
+
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_leer">Leer</string>
+    <string name="btn_borrar">Borrar</string>
+
+    <string name="btn_crear_varios">Crear notas.txt, datos.txt, config.json</string>
+    <string name="btn_crear_carpeta">Crear carpeta MisReportes/ + guardar reporte.txt</string>
+
+    <string name="titulo_ruta_archivo">Ruta base de la app:\n</string>
+    <string name="archivo_no_existe">El archivo no existe</string>
+    <string name="archivo_borrado">Archivo borrado</string>
+    <string name="archivos_creados">3 archivos creados</string>
+    <string name="carpeta_creada">Carpeta MisReportes/ creada y archivo guardado</string>
+</resources>
